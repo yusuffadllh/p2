@@ -69,18 +69,19 @@ Berikut merupakan spesifikasi komponen yang digunakan dalam pembuatan Self-Balan
 | No. | Komponen | Spesifikasi | Jumlah |
 |:---:|---|---|:---:|
 | 1 | Mikrokontroler | ESP32 Dev Kit V1 | 1 |
-| 2 | Sensor IMU | MPU9250 | 1 |
-| 3 | Motor Driver | L298N | 2 |
-| 4 | Motor DC | Motor DC JGA25-370 | 2 |
-| 5 | Baterai | 2x 18650 3,7v 4800mAh | 1 set |
-| 6 | Rangka / Sasis | 3D Print | 1 set|
-| 7 | Roda | Roda TT Motor (65mm) | 2 |
-| 8 | Kapasitor | Elco Kapasitor 470µF 35v | 1 |
-| 9 | Stepdown| LM2596 Adjustable DC-DC | 1 |
-| 10 | Sakelar | Saklar Rocker Switch 2 pin On-Off | 1 |
-| 11 | Kabel dan konektor | Kabel AWG 24 | Secukupnya |
-| 12 | Baterai Holder | Holder 18650 x2 Tipe Seri | 1 |
-| 13 | PCB | PCB 5cm x 7cm | 1 |
+| 2 | Mikrokontroler | ESP32 S3 | 1 |
+| 3 | Sensor IMU | MPU9250 | 1 |
+| 4 | Motor Driver | L298N | 2 |
+| 5 | Motor DC | Motor DC JGA25-370 | 2 |
+| 6 | Baterai | 2x 18650 3,7v 4800mAh | 1 set |
+| 7 | Rangka / Sasis | 3D Print | 1 set|
+| 8 | Roda | Roda TT Motor (65mm) | 2 |
+| 9 | Kapasitor | Elco Kapasitor 470µF 35v | 1 |
+| 10 | Stepdown| LM2596 Adjustable DC-DC | 1 |
+| 11 | Sakelar | Saklar Rocker Switch 2 pin On-Off | 1 |
+| 12 | Kabel dan konektor | Kabel AWG 24 | Secukupnya |
+| 13 | Baterai Holder | Holder 18650 x2 Tipe Seri | 1 |
+| 14 | PCB | PCB 5cm x 7cm | 1 |
 
 </div>
 
@@ -91,18 +92,19 @@ Berikut merupakan spesifikasi komponen yang digunakan dalam pembuatan Self-Balan
 | No. | Nama Komponen | Jumlah | Harga Satuan (Rp) | Subtotal (Rp) |
 |:---:|---|:---:|---:|---:|
 | 1 | ESP32 Devkit v1 | 1 | Rp 90.000 | Rp 90.000 |
-| 2 | MPU9250 | 1 | Rp 100.000 | Rp 100.000 |
-| 3 | PCB | 1 | Rp 5.000 | Rp 5.000 |
-| 4 | Motor Driver L298N | 2 | Rp 26.000 | Rp 52.000 |
-| 5 | Motor DC JGA25-370 | 2 | Rp 127.000 | Rp 254.000 |
-| 6 | 2x 18650 3,7v 4800mAh | 2 | Rp 15.000 | Rp 30.000 |
-| 7 | Roda TT Motor | 2 | Rp 13.000 | Rp 26.000 |
-| 8 | Elco Kapasitor 470µF 35v | 1 | Rp 700 | Rp 7000 |
-| 9 | LM2596 Adjustable DC-DC  | 1 | Rp 15.000 | Rp 15.000 |
-| 10 | Saklar Rocker Switch 2 pin On-Off | 1 | Rp 500 | Rp 500 |
-| 11 | Kabel AWG 24 | 5 | Rp 5.000 | Rp 25.000 |
-| 12 | Holder 18650 x2 Tipe Seri | 1 | Rp 6.000 | Rp 6.000 |
-| | **TOTAL BIAYA** | | | **Rp 610.500** |
+| 2 | ESP32 S3 | 1 | Rp 105.600 | Rp 105.600 |
+| 3 | MPU9250 | 1 | Rp 100.000 | Rp 100.000 |
+| 4 | PCB | 1 | Rp 5.000 | Rp 5.000 |
+| 5 | Motor Driver L298N | 2 | Rp 26.000 | Rp 52.000 |
+| 6 | Motor DC JGA25-370 | 2 | Rp 127.000 | Rp 254.000 |
+| 7 | 2x 18650 3,7v 4800mAh | 2 | Rp 15.000 | Rp 30.000 |
+| 8 | Roda TT Motor | 2 | Rp 13.000 | Rp 26.000 |
+| 9 | Elco Kapasitor 470µF 35v | 1 | Rp 700 | Rp 7000 |
+| 10 | LM2596 Adjustable DC-DC  | 1 | Rp 15.000 | Rp 15.000 |
+| 11 | Saklar Rocker Switch 2 pin On-Off | 1 | Rp 500 | Rp 500 |
+| 12 | Kabel AWG 24 | 5 | Rp 5.000 | Rp 25.000 |
+| 13 | Holder 18650 x2 Tipe Seri | 1 | Rp 6.000 | Rp 6.000 |
+| | **TOTAL BIAYA** | | | **Rp 715.500** |
 
 </div>
 
