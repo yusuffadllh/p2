@@ -69,9 +69,9 @@ Berikut merupakan spesifikasi komponen yang digunakan dalam pembuatan Self-Balan
 | No. | Komponen | Spesifikasi | Jumlah |
 |:---:|---|---|:---:|
 | 1 | Mikrokontroler | ESP32 Dev Kit V1 | 1 |
-| 2 | Sensor IMU | MPU6050 | 1 |
-| 3 | Motor Driver | L9110S | 2 |
-| 4 | Motor DC | TT Geared DC Gearbox Kuning | 2 |
+| 2 | Sensor IMU | MPU9250 | 1 |
+| 3 | Motor Driver | L298N | 2 |
+| 4 | Motor DC | Motor DC JGA25-370 | 2 |
 | 5 | Baterai | 2x 18650 3,7v 4800mAh | 1 set |
 | 6 | Rangka / Sasis | 3D Print | 1 set|
 | 7 | Roda | Roda TT Motor (65mm) | 2 |
@@ -91,18 +91,18 @@ Berikut merupakan spesifikasi komponen yang digunakan dalam pembuatan Self-Balan
 | No. | Nama Komponen | Jumlah | Harga Satuan (Rp) | Subtotal (Rp) |
 |:---:|---|:---:|---:|---:|
 | 1 | ESP32 Devkit v1 | 1 | Rp 90.000 | Rp 90.000 |
-| 2 | MPU6050 | 1 | Rp 28.000 | Rp 28.000 |
+| 2 | MPU9250 | 1 | Rp 100.000 | Rp 100.000 |
 | 3 | PCB | 1 | Rp 5.000 | Rp 5.000 |
-| 4 | Motor Driver L9110s | 2 | Rp 15.000 | Rp 30.000 |
-| 5 | TT Geared DC Gearbox Kuning | 2 | Rp 16.000 | Rp 32.000 |
+| 4 | Motor Driver L298N | 2 | Rp 26.000 | Rp 52.000 |
+| 5 | Motor DC JGA25-370 | 2 | Rp 127.000 | Rp 254.000 |
 | 6 | 2x 18650 3,7v 4800mAh | 2 | Rp 15.000 | Rp 30.000 |
-| 7 | Roda TT Motor | 2 | Rp 8.000 | Rp 16.000 |
+| 7 | Roda TT Motor | 2 | Rp 13.000 | Rp 26.000 |
 | 8 | Elco Kapasitor 470µF 35v | 1 | Rp 700 | Rp 7000 |
 | 9 | LM2596 Adjustable DC-DC  | 1 | Rp 15.000 | Rp 15.000 |
 | 10 | Saklar Rocker Switch 2 pin On-Off | 1 | Rp 500 | Rp 500 |
 | 11 | Kabel AWG 24 | 5 | Rp 5.000 | Rp 25.000 |
 | 12 | Holder 18650 x2 Tipe Seri | 1 | Rp 6.000 | Rp 6.000 |
-| | **TOTAL BIAYA** | | | **Rp 284.000** |
+| | **TOTAL BIAYA** | | | **Rp 610.500** |
 
 </div>
 
